@@ -1,45 +1,54 @@
 {
-  "hero": {
-    "badge": "Hecho con Alma desde 2020",
-    "title": "El Auténtico Yogurt Griego Artesanal",
-    "subtitle": "Preparado tradicionalmente en pequeños lotes, con leche seleccionada y cultivo probiótico vivo. Directo de nuestra cocina a tu mesa.",
+    "store": {
+        "name": "Yogurt Alma",
+        "whatsapp": "595981123456",
+        "alias": "yogurtalma",
+        "address": "Av. Ejemplo 123, Asunción",
+        "coordinates": {
+            "lat": -25.2867,
+            "lon": -57.6329
+        },
+        "badWeather": false,
+        "google_sheets_url": "https://script.google.com/macros/s/TU_SCRIPT_ID/exec"
     },
-  "store": {
-    "name": "Yogurt Alma",
-    "whatsapp": "595994883355",
-    "alias": "0994883355",
-    "location": {
-      "lat": -25.2914380,
-      "lng": -57.6451651
+    "hero": {
+        "badge": "ARTESANAL DESDE EL CORAZÓN",
+        "title": "Yogurt Alma",
+        "subtitle": "El auténtico sabor artesanal, hecho con amor cada día",
+        "button": "Ver productos del día"
     },
-    "google_sheets_url": "https://script.google.com/macros/s/AKfycbyDIOjlGOFuVosYPlvRVnY9xEPoYxwi7D8koCl6LSBg9URFkhOUxNO1ZXcmDDG82jr1/exec"
-  },
-  "delivery_zones": [
-    { "maxKm": 3, "price": 5000, "label": "Cercana" },
-    { "maxKm": 8, "price": 8000, "label": "Media" },
-    { "maxKm": 15, "price": 12000, "label": "Lejana" }
-  ],
-  "categories": {
-    "order": ["Gaseosa", "con", "sin"],
-    "names": {
-      "con": "Tradicional",
-      "sin": "Sin Lactosa",
-      "gaseosa": "Gaseosa"
+    "categories": {
+        "order": ["con", "sin", "gaseosa"],
+        "names": {
+            "con": "Con Lactosa",
+            "sin": "Sin Lactosa",
+            "gaseosa": "Gaseosas"
+        },
+        "descriptions": {
+            "con": "El auténtico sabor tradicional, cremoso y equilibrado",
+            "sin": "Digestivo y ligero, manteniendo toda la cremosidad",
+            "gaseosa": "Bebidas refrescantes para acompañar"
+        },
+        "folders": {
+            "con": "con",
+            "sin": "sin",
+            "gaseosa": "gaseosa"
+        },
+        "logos": {
+            "con": null,
+            "sin": null,
+            "gaseosa": null
+        }
     },
-    "descriptions": {
-      "con": "Receta clásica con toda la cremosidad y el sabor auténtico del yogurt griego tradicional",
-      "sin": "La misma cremosidad, sin compromisos. Perfecto para quienes buscan una opción digestiva sin perder el sabor"
-      "gaseosa": "Los mejores sabores para refrescarte"
-    },
-    "logos": {
-      "con": "Logo%20lac.png",
-      "sin": "logo%20sin%20lac.png"
-       "gaseosa": logo%20gaseosa%20lac.png
-    },
-    "folders": {
-      "con": "Con lactosa",
-      "sin": "Sin lactosa",
-      "gaseosa": "Gaseosa"
+    "delivery": {
+        "baseFee": 5000,
+        "kmBlockSize": 5,
+        "badWeatherSurcharge": 10000,
+        "asuncionBounds": {
+            "north": -25.20,
+            "south": -25.37,
+            "west": -57.68,
+            "east": -57.45
+        }
     }
-  }
 }
