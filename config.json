@@ -17,7 +17,7 @@
         "subtitle": "El auténtico sabor artesanal, hecho con amor cada día",
         "button": "Ver productos del día"
     },
-    "categories": {
+        "categories": {
         "order": ["con", "sin", "gaseosa"],
         "names": {
             "con": "Con Lactosa",
@@ -30,14 +30,14 @@
             "gaseosa": "Bebidas refrescantes para acompañar"
         },
         "folders": {
-            "con": "con",
-            "sin": "sin",
-            "gaseosa": "gaseosa"
+            "con": "Con lactosa",
+            "sin": "Sin lactosa",
+            "gaseosa": "Gaseosas"
         },
         "logos": {
-            "con": null,
-            "sin": null,
-            "gaseosa": null
+            "con": "Logo lac.png",
+            "sin": "logo sin lac.png",
+            "gaseosa": "Gaseosa.png"
         }
     },
     "delivery": {
