@@ -1,15 +1,15 @@
 {
     "store": {
         "name": "Yogurt Alma",
-        "whatsapp": "595981123456",
+        "whatsapp": "595994883355",
         "alias": "yogurtalma",
-        "address": "Av. Ejemplo 123, Asunción",
+        "address": "P87V+23G, Juan Diaz de Solis 1658, Asunción",
         "coordinates": {
-            "lat": -25.2867,
-            "lon": -57.6329
+            "lat": -25.2875,
+            "lon": -57.65708
         },
         "badWeather": false,
-        "google_sheets_url": "https://script.google.com/macros/s/TU_SCRIPT_ID/exec"
+        "google_sheets_url": "https://script.google.com/macros/s/AKfycbzFzfL5jBeuoynkKWL4zY4sk1OV349EeOq5qTFrulJ4wt8R-Fp05R4aYCnhV6NyTyMW/exec"
     },
     "hero": {
         "badge": "ARTESANAL DESDE EL CORAZÓN",
